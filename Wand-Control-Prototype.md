@@ -1,2 +1,2 @@
-### Wand Control Prototype
+# Wand Control Prototype
 ***
