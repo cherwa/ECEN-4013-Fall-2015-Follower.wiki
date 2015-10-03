@@ -1,2 +1,2 @@
-### Wand Communication Prototype
+# Wand Communication Prototype
 ***
