@@ -1,2 +1,2 @@
-### Wand Mode Prototype
+# Wand Mode Prototype
 ***
