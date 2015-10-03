@@ -1,2 +1,2 @@
-#Communication Prototype
+#Watchdog Communication Prototype
 ***
