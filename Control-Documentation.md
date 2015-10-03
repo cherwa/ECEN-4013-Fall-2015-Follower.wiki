@@ -1,2 +1,2 @@
-# Control Documentation
+# Watchdog Control Documentation
 ***
