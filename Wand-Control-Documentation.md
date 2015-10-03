@@ -1,2 +1,2 @@
-### Wand Control Documentation 
+# Wand Control Documentation 
 ***
