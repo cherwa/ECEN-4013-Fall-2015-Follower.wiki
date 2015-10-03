@@ -1,2 +1,2 @@
-### Wand Mode Documentation 
+# Wand Mode Documentation 
 ***
