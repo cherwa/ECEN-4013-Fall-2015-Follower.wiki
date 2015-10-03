@@ -1,2 +1,2 @@
-### Wand Control Research
+# Wand Control Research
 ***
