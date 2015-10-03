@@ -1,2 +1,2 @@
-### Wand Power Documentation 
+# Wand Power Documentation 
 ***
