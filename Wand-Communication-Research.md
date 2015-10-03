@@ -1,2 +1,2 @@
-### Wand Communication Research
+# Wand Communication Research
 ***
