@@ -1,2 +1,2 @@
-### Wand Communication Documentation 
+# Wand Communication Documentation 
 ***
