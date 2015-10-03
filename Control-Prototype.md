@@ -1,2 +1,2 @@
-# Control Prototype
+# Watchdog Control Prototype
 ***
