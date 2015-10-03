@@ -1,2 +1,2 @@
-### Wand Power Research
+# Wand Power Research
 ***
