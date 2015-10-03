@@ -1,2 +1,2 @@
-#Power Documentation
+#Watchdog Power Documentation
 ***
