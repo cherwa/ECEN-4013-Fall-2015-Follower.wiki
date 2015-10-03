@@ -1,4 +1,4 @@
-### Watchdog Research
+# Watchdog Research
 * [Control](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Control-Research)    
 * [Communication](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Communication-Research)    
 * [Health, Mode, and Sound](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Health,-Mode,-and-Sound-Research)    
