@@ -1,2 +1,2 @@
-### Wand Mode Research
+# Wand Mode Research
 ***
