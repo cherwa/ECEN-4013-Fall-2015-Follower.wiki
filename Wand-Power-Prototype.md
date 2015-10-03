@@ -1,2 +1,2 @@
-### Wand Power Prototype
+# Wand Power Prototype
 ***
