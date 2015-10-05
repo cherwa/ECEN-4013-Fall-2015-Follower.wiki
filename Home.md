@@ -10,7 +10,7 @@
 ***
 ## Team Members
 * Kelly Nugent - Project Manager
-* Jacob Harpman - Lead Engineer
+* Jacob Harman - Lead Engineer
 * Cody Blades 
 * Kevin Seitz
 * Robert Bloomfield
