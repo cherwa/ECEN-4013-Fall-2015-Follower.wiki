@@ -1,7 +1,4 @@
-# Watchdog Block Diagram 
-***
-
-# Wand Block Diagram
+# Block Diagram 
 ***
 
 # Previous Block Diagrams
