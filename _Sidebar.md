@@ -4,7 +4,7 @@
 [Project Requirements](http://ecen4013.okstate.edu/docs/project2/fa2015/Fall2015FollowerAndWatchdog.pdf)  
 [Team Contract](file:///Users/kellynugent/Documents/Team%205%20Contract.htm)  
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Block-Diagram)    
-[Flow Charts](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Flow-Charts)    
+[Flow Chart](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Flow-Chart)    
 [Gantt Chart](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Gannt-Chart)    
 
 ***
