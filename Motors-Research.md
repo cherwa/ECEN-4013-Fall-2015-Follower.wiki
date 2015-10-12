@@ -20,25 +20,38 @@
 * All the platforms will operate at 5.0V and would be operated by pulsating them on and off. 
 
 ***
-##Motor Control
+
+##Motor Encoders
+
+**Primary Choice:**
+* Encoders that come with Rover5. 
+
+**Secondary Choice:**
+* Codewheel Sticker CW-32 
+* AMT 102-V
+
+**Research:**
+* The encoders that come with the Rover5 is sufficient enough for what is needed, since the watchdog speed is slow enough that the precision is not required. 
+* The other encoder cost a bit more and would have to be installed. 
+
+***
+##Motors/ Robot Platform Research
 **Requirements:**
-* Cannot be a prebuilt micro-controller/ motor control circuit board.
+* The device must be able to do a full rotation in 60 seconds.
 
 **Datasheet:**
 
-
 **Primary Choice:**
-* L298N
+* Rover5 (ROB-10336)
 
 **Secondary Choice:**
-* SN754410
+* Magician (ROB-10825) 
+* Wild Thumper (ROB-11056)
 
 **Research:**
-* The L298N can output the voltage and current required to operate the motors.
-* It all has extra enable pins that can all more control of stopping the motors from operating.
-* L298N is simpler to implement. 
-* The one good thing about the SN754410 has over the L298N is that it could give the motor high or low voltage depending on whether the input is high or low.
+* Rover5 is the best option because it has the lowest price with highest torque.
+* It also comes preassemble, while the others have to be built. 
+* The Wild Thumper has the best robot chassis frame, but it is high in cost.
+* All the platforms will operate at 5.0V and would be operated by pulsating them on and off. 
 
 ***
-
-
