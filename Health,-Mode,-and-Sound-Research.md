@@ -81,7 +81,7 @@
 **Datasheets:**
 ***
 
-#Amplifier
+#Amplifier Research
 **Requirements:**
 
 **Primary Choice:**
@@ -111,5 +111,28 @@
 **Datasheets:**
 ***
 
+# Audio Decoder Research
+**Requirements:**
+
+**Primary Choice:**
+* OGG Vorbis Break-Out-Board
+* Adafruit #2133   
+      
+**Primary Research:**
+* This board has integrated 2MB flash chip.
+* It outputs low-amplitude analog sound waves.
+* The power requirement is 3.3V or 5V. 
+
+**Secondary Choice:**
+* MP3 Audio Decoder Microcontroller
+* Sparkfun #VS1103B
+
+**Secondary Research**
+* Decodes MP3s, but requires a lot of complimentary circuitry to implement. 
+* Circuitry considerations include: reading flash memory, serializing the audio file, pcb layout, and conditions the audio output with capacitors. 
+* This chip has a 5.5kB flash for programming and has a 48 pin package.
+
+**Datasheets:**
+***
 # Flow Chart
 ***
