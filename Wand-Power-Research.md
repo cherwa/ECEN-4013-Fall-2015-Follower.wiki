@@ -1,8 +1,8 @@
 # Control Rod Research
 
 **Requirements:**
-* Will power all electronics on the control rod for a maximum of two hours
-* Electronics will draw ~250mA at ~3.3V  
+* Will power all electronics on the control rod for a maximum of two hours.
+* Electronics will draw ~250mA at ~3.3V.
 
 **Datasheet:**
 
