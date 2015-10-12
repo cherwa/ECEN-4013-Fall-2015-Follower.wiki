@@ -27,7 +27,7 @@
 * 2 LEDs of different colors
 * Free from method's kit   
 
-** Primary Research:**
+**Primary Research:**
 * LEDs' implementation is simple.
 * LEDs' only require two pins.
 * Since the condition that lights these LEDs is mutually exclusive, a single pin can be used if an inverting transistor is placed before one of the LEDs. 
