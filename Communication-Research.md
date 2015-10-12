@@ -24,3 +24,7 @@
 * The IR LEDs would be the best option for the fact that it would not require as much programing to make it work. 
 
 ***
+
+##IR Transmitter
+**Requirements:**
+*
