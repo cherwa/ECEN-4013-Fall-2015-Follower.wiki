@@ -21,20 +21,6 @@
 
 ***
 
-##Motor Encoders
-
-**Primary Choice:**
-* Encoders that come with Rover5. 
-
-**Secondary Choice:**
-* Codewheel Sticker CW-32 
-* AMT 102-V
-
-**Research:**
-* The encoders that come with the Rover5 is sufficient enough for what is needed, since the watchdog speed is slow enough that the precision is not required. 
-* The other encoder cost a bit more and would have to be installed. 
-
-***
 ##Motors/ Robot Platform Research
 **Requirements:**
 * The device must be able to do a full rotation in 60 seconds.
@@ -53,5 +39,20 @@
 * It also comes preassemble, while the others have to be built. 
 * The Wild Thumper has the best robot chassis frame, but it is high in cost.
 * All the platforms will operate at 5.0V and would be operated by pulsating them on and off. 
+
+***
+
+##Motor Encoders
+
+**Primary Choice:**
+* Encoders that come with Rover5. 
+
+**Secondary Choice:**
+* Codewheel Sticker CW-32 
+* AMT 102-V
+
+**Research:**
+* The encoders that come with the Rover5 is sufficient enough for what is needed, since the watchdog speed is slow enough that the precision is not required. 
+* The other encoder cost a bit more and would have to be installed. 
 
 ***
