@@ -1,5 +1,5 @@
 # Block Diagram 
-![alt tag](http://i.imgur.com/b20ObBl)
+https://cloud.githubusercontent.com/assets/13893245/10420397/ab1068b8-7058-11e5-8a19-905c26fb6c81.png
 ***
 
 # Previous Block Diagrams
