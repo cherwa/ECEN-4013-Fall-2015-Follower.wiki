@@ -18,6 +18,15 @@
 * With three 7-segement displays, assuming that only the number "1" must be displayed on the 3rd, 16 pins would be needed.
 * These outputs can be multiplexed into just 4 bits and logic gates can be used to convert the compressed value into 16 outputs.
 
+**Tertiary Choice:**
+* 10 LEDs from Method's Kit
+
+**Tertiary Research:**
+* Assuming the maximum health of the robot is 100, each LED would represent a decade of health.
+* They would light up in a bar accordingly.
+* Would not be as human readable as a 7-segment display. 
+* Requires 10 I/O pins or 4 if multiplexed.  
+
 **Datasheets:**
 ***
 # Mode Research
@@ -60,11 +69,11 @@
 * The speaker only outputs 0.5W.
 * It runs the risk of sounding fuzzy at high volumes, but it is still a cheap, lightweight option speaker. 
 
-**Third Choice:**
+**Tertiary Choice:**
 * 4" 20W Speaker 
 * Adafruit #1732
 
-**Third Research:**
+**Tertiary Research:**
 * This speaker weighs 250 grams and can output 20W of power. 
 * Frequency response of 60Hz to 24kHz.
 * All the other speakers do not have a listed frequency response.
@@ -81,24 +90,23 @@
 
 **Primary Research:**
 * This op-amp has a minimum passing Gain Bandwidth Product of 1.35.
-* This speaker outputs 1W and will be sufficiently loud.
+* Audio is at maximum 22kHz, therefore, this is a sufficient GBP.
 
 **Secondary Choice:**
-* 2" 0.5W Speaker
-* Sparkfun #COM-09151
+* Class D Audio Amplifier Chip
+* Digitkey #NCS2632DTBR2GOSCT-ND
 
 **Secondary Research:**
-* The speaker only outputs 0.5W.
-* It runs the risk of sounding fuzzy at high volumes, but it is still a cheap, lightweight option speaker. 
+* Amplifier has a consistently flat gain between 20Hz and 22kHz.
+* It has a signal to noise ratio of 105dB.
+*The rail voltages required are (+/-)5V. 
 
-**Third Choice:"
-* 4" 20W Speaker 
-* Adafruit #1732
+**Tertiary Choice:**
+* Op-Amp from Methods Kit
 
-**Third Research:**
-* This speaker weighs 250 grams and can output 20W of power. 
-* Frequency response of 60Hz to 24kHz.
-* All the other speakers do not have a listed frequency response.
+**Tertiary Research:**
+* This op-amp is already on-hand, but they have been previously experimentally measured to have a lackluster GBP of <1MHz. 
+* They tend to mute high frequencies. 
 
 **Datasheets:**
 ***
