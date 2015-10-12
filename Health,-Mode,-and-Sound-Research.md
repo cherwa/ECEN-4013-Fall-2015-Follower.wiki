@@ -36,27 +36,72 @@
 * Sparkfun #COM-10191
 
 **Secondary Research:**
-
+* Requires three pins. 
+* RGB LED has a maximum forward current of 60mA (20mA per diode).
 
 **Datasheets:**
 ***
 # Sound Research
 **Requirements:**
 
-**Research:**
-* Weight of the speakers should have the potential to become exponentially heavier as size increase.
-* 
-* 
-
 **Primary Choice:**
-* 4-digit 7-segment display
-* Adafruit #878     
+* 3" 1W Speaker
+* Adafruit #1313 
+
+**Primary Research:**
+* 50 grams in weight is preferred since the speakers have the potential to become exponentially heavier as size increase.
+* This speaker outputs 1W and will be sufficiently loud.
 
 **Secondary Choice:**
-* 3 individual 7-segment display
-* Sparkfun #COM-09191
+* 2" 0.5W Speaker
+* Sparkfun #COM-09151
+
+**Secondary Research:**
+* The speaker only outputs 0.5W.
+* It runs the risk of sounding fuzzy at high volumes, but it is still a cheap, lightweight option speaker. 
+
+**Third Choice:"
+* 4" 20W Speaker 
+* Adafruit #1732
+
+**Third Research:**
+* This speaker weighs 250 grams and can output 20W of power. 
+* Frequency response of 60Hz to 24kHz.
+* All the other speakers do not have a listed frequency response.
 
 **Datasheets:**
 ***
+
+#Amplifier
+**Requirements:**
+
+**Primary Choice:**
+* Op-Amp
+* Digikey #497-8110-2-ND
+
+**Primary Research:**
+* This op-amp has a minimum passing Gain Bandwidth Product of 1.35.
+* This speaker outputs 1W and will be sufficiently loud.
+
+**Secondary Choice:**
+* 2" 0.5W Speaker
+* Sparkfun #COM-09151
+
+**Secondary Research:**
+* The speaker only outputs 0.5W.
+* It runs the risk of sounding fuzzy at high volumes, but it is still a cheap, lightweight option speaker. 
+
+**Third Choice:"
+* 4" 20W Speaker 
+* Adafruit #1732
+
+**Third Research:**
+* This speaker weighs 250 grams and can output 20W of power. 
+* Frequency response of 60Hz to 24kHz.
+* All the other speakers do not have a listed frequency response.
+
+**Datasheets:**
+***
+
 # Flow Chart
 ***
