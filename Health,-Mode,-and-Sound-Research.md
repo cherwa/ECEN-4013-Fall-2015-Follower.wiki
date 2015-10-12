@@ -60,7 +60,7 @@
 * The speaker only outputs 0.5W.
 * It runs the risk of sounding fuzzy at high volumes, but it is still a cheap, lightweight option speaker. 
 
-**Third Choice:"
+**Third Choice:**
 * 4" 20W Speaker 
 * Adafruit #1732
 
