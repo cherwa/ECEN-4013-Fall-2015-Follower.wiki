@@ -1,4 +1,5 @@
 # Block Diagram 
+![alt tag](http://i.imgur.com/b20ObBl)
 ***
 
 # Previous Block Diagrams
