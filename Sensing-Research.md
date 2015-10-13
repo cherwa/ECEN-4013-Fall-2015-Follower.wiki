@@ -2,6 +2,8 @@
 
 ##Collision Sensor
 
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10456495/4d54b3e8-7187-11e5-8394-aface8028190.png)
+
 **Requirements:**
 * No requirements give for collision.
 * Must follow the wand from up to 15 feet away, and must stop within five feet. 
