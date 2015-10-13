@@ -5,10 +5,6 @@
 **Requirements:**
 * The device must be able to detect where the control rod is up to 15 feet away and move to within five feet of the control rod. 
 
-**Schematics:** 
-
-**Flow Chart:**
-
 **Primary Choice:**
 * QSE113-ND (phototransistor) 
 * HSDL-5420 (photodiode) 
@@ -25,6 +21,44 @@
 
 ***
 
-##IR Transmitter
+##IR Transmission
+
 **Requirements:**
-*
+* When motion is detected, fire a IR Packet. 
+
+**Primary Choice:**
+* Lumex OED-EL-1L2
+* 771-BSH202215
+* 863-NTR4003NT1G
+
+**Secondary Choice:**
+* EL-IR204/H16/L10
+* 2N2222A BJT
+
+**Third Choice:**
+* Vishay VSMB390X01
+
+**Research:**
+* Once the IR LEDs were narrowed down, they were pretty similar.
+* The differences include angle, radiant intensity, and price. 
+* P-Channel Mosfet will be used as a switch that is modulating the IR LEDs at 56kHz.
+* N-Channel Mosfet will be used to connect the circuit to ground.
+
+## IR Receiver
+
+**Requirements:**
+* Device must be able to receive damage and health packets.
+
+**Primary Choice:**
+* TSOP4856
+
+**Secondary Choice:**
+* TOP34156
+
+**Research:**
+* IR LED emitters did not vary much once they were narrowed down. 
+* The differences include angle, radiant intensity, and price. 
+
+***
+
+
