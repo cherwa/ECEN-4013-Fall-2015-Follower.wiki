@@ -1,5 +1,4 @@
-# Health Research
-**Requirements:**
+## Health Research
 
 **Primary Choice:**
 * 4-digit 7-segment display
@@ -23,7 +22,7 @@
 * Would not be as human readable as a 7-segment display. 
 * Requires 10 I/O pins or 4 if multiplexed.  
 
-# Mode Research
+## Mode Research
 
 **Primary Choice:**
 * 2 LEDs of different colors
@@ -40,9 +39,7 @@
 * RGB LED has a maximum forward current of 60mA (20mA per diode).
 
 ***
-# Sound Research
-**Requirements:**
-* Must be able to emit sound when different actions occur. 
+## Sound Research
 
 **Primary Choice:**
 * 3" 1W Speaker
@@ -67,7 +64,7 @@
 
 ***
 
-#Amplifier Research
+##Amplifier Research
 
 **Primary Choice:**
 * Op-Amp
@@ -90,7 +87,10 @@
 * They tend to mute high frequencies. 
 ***
 
-# Audio Decoder Research
+## Audio Decoder Research
+
+**Requirements:**
+* Must be able to emit sound when different actions occur. 
 
 **Primary Choice:**
 * OGG Vorbis Break-Out-Board
