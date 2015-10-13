@@ -54,5 +54,6 @@
 **Research:**
 * The encoders that come with the Rover5 is sufficient enough for what is needed, since the watchdog speed is slow enough that the precision is not required. 
 * The other encoder cost a bit more and would have to be installed. 
-
+* While researching how to implement the encoders I found that they added a layer of complexity that was not needed.
+* The final deciding factor was that if our robot did slip then it would still see the wand in the direction needed to correct its self so that it could head toward the wand.
 ***
