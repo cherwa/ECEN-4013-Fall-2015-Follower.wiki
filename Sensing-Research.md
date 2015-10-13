@@ -1,16 +1,46 @@
 #Watchdog Collision Detection Research
 
+##Collision Sensor
+
 **Requirements:**
 * No requirements give for collision.
 * Must follow the wand from up to 15 feet away, and must stop within five feet. 
 
-**Simple Bumper System:**
-* Wire whiskers will extend past the front of the robot, and when one of them comes into contact with something, the wiser will bend back making an electrical connection with a bolt and sending a digital high to one of the pins on the micro-controller. 
-* An interrupt will trigger and cause the robot to stop and reorient itself. 
+**Primary Choice:**
+* Physical Sensor 
 
-**Flow Chart:**
+**Secondary Choice:**
+* IR Sensor
+
+**Third Choice:**
+* Ultrasonic Sensor
+
+**Research:**
+* Physical sensor is easier to implement.
+* It is by far the cheapest option.
+* Ultrasonic sensors either cost too much or are unreliable from a from a physical standpoint if an off-brand version is purchased.
+* IR sensor is fairly cheap, but overcomplicates the problem.  
+
+##Motion Detector
+
+**Requirements:**
+* Device must rotate and perform motion checks every 30 degrees.
+* Must be able to sense motion up to 20 feet.
+* Must complete a full rotation in 60 seconds. 
 
 **Primary Choice:**
-*
-***
+* MC1603112 
 
+**Secondary Choice:**
+* AMN44121 
+
+**Third Choice:**
+* AMN43121
+
+**Research:**
+* IR is the simplest way to go about detecting motion.
+* It is relatively simple to set up and integrate into the project.
+* Sensor picked is based on its range and price.
+* Other sensors do not quite detect far enough for requirements or are more expensive than the primary choice.
+
+***
