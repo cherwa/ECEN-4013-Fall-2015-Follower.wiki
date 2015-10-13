@@ -1,11 +1,25 @@
 # Watchdog Control Research
 
+![alt tag](http://www.microchip.com/_images/ics/medium-dsPIC33EP256MU806-TQFP-64.png)
+
+[Microchip ](http://www.microchip.com/_images/ics/medium-dsPIC33EP256MU806-TQFP-64.png)
+
 **Requirements:**
 * In order to integrate all the electrical devices on the platform we need a microncontroller board or a micro- controller.
 
 **Primary Choice:**
+* dsPIC33EP256MU806 
+
+**Secondary Choice:**
+* dsPIC33EP256MU810
+
+**Third Choice:**
+* ATmega2560 
 
 **Research:**
+* The dsPIC33EP256MU806 has 64 pins in the TQFP package and has 51 I/O available as well.
+* This is the most efficient chip with the coolest number of available general purpose I/O.
+* It has a free development environment as well as a free compiler in the C language.  
 
 **Flow Chart:**
 
