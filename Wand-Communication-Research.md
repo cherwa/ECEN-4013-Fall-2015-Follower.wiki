@@ -6,6 +6,7 @@
 
 FIGURE C.1. PRM211 CHIP [1]
 
+
 **Requirements:**
 * Needs to be able to tell the watchdog which mode it is in.
 
