@@ -29,12 +29,13 @@ FIGURE C.1. PRM211 CHIP [1]
 
 ![alt tag](https://cdn-reichelt.de/bilder/web/artikel_ws/A501/SFH_4550_01.jpg)     
 FIGURE C.2. SFH4550 [3]
+
 **Requirements:**
 * Send out a beacon for the watchdog to find the control rod when it is in follower mode.
  
 **Primary Choice:**
 * SFH4550 
-* [Datasheet](http://www.mouser.com/ds/2/311/SFH%204550,%20Lead%20(Pb)%20Free%20Product%20-%20RoHS%20Compliant-335475.pdf)
+* [Datasheet](http://www.mouser.com/ds/2/311/SFH%204550,%20Lead%20(Pb)%20Free%20Product%20-%20RoHS%20Compliant-335475.pdf) [4]
 
 **Secondary Choice:**
 * VSLY5850
