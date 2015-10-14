@@ -49,6 +49,6 @@ FIGURE C.2. SFH4550 [3]
 ###References
 [1]Laird Technologies PRM211 Chip. 2015.      
 [2]915 MHz Wireless Module, 1st ed. 2015.     
-[3]SFH4550. 2015.
+[3]SFH4550. 2015.      
 [4]High Power Infrared Emitter (850 nm), 1st ed. 2015.
 ***
