@@ -8,7 +8,7 @@ FIGURE C.1. MICRO-CONTROLLER [1]
 
 **Primary Choice:**
 * PIC16F886
-* [Datasheet](http://www.mouser.com/ds/2/216/WP154A4SUREQBFZGW-67444.pdf) [2]
+* [Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/41291D.pdf) [2]
 
 **Secondary Choice:**
 * ATmega328
@@ -22,5 +22,5 @@ FIGURE C.1. MICRO-CONTROLLER [1]
 
 ##References:
 [1] Microchip.com, 'PIC16F886 - 8-bit PIC® Microcontrollers', 2015. [Online]. Available: http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC16F886. [Accessed: 14- Oct- 2015].     
-[2]Kingbright, 1st ed. 2015.
+[2] Microchip.com, 'PIC16F886 - 8-bit PIC® Microcontrollers', 2015. [Online]. Available: http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC16F886. [Accessed: 14- Oct- 2015].
 ***
