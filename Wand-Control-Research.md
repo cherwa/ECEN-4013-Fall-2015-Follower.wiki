@@ -17,7 +17,7 @@ FIGURE C.1. MICRO-CONTROLLER [1]
 * IC16F877a
 
 **Research:**
-* IC16F886 is a basic 8-bit micro-controller that will run the small amount of I/O on the control rod, as well as supporting a couple of peripherals that will be needed for communicating to the watchdog.
+* PIC16F886 is a basic 8-bit micro-controller that will run the small amount of I/O on the control rod, as well as supporting a couple of peripherals that will be needed for communicating to the watchdog.
 * It has a free complier and development environment.
 
 ###References:
