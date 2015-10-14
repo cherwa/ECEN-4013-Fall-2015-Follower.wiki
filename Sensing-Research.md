@@ -38,8 +38,13 @@
 * Must be able to sense motion up to 20 feet.
 * Must complete a full rotation in 60 seconds. 
 
+**Datasheet:**
+
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10486393/5fc19ea6-7254-11e5-8983-380bb0c1e7b2.PNG)
+
 **Primary Choice:**
 * MC1603112 
+* [Datasheet](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/files/13271/bltn_eng_pir.pdf) [1]
 
 **Secondary Choice:**
 * AMN44121 
@@ -52,5 +57,12 @@
 * It is relatively simple to set up and integrate into the project.
 * Sensor picked is based on its range and price.
 * Other sensors do not quite detect far enough for requirements or are more expensive than the primary choice.
+
+**Flow Chart:**
+
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10486092/fd7199b4-7252-11e5-81a3-94377b8b97c6.PNG)
+
+##References
+[1]1st ed. 2015.
 
 ***
