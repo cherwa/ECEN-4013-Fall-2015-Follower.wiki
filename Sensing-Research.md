@@ -1,4 +1,4 @@
-#Watchdog Collision Detection Research
+#Watchdog Collision/Motion Detection Research
 
 ##Collision Sensor
 
