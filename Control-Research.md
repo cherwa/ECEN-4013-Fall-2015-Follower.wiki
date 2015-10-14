@@ -1,11 +1,10 @@
 # Watchdog Control Research
 
-![alt tag](http://www.microchip.com/_images/ics/medium-dsPIC33EP256MU806-TQFP-64.png)
-
-[Microchip ](http://www.microchip.com/_images/ics/medium-dsPIC33EP256MU806-TQFP-64.png)
+<a href="url"><img src="http://www.microchip.com/_images/ics/medium-dsPIC33EP256MU806-TQFP-64.png" align="center">
+       FIGURE 1. MICRO-CONTROLLER [1]
 
 **Requirements:**
-* In order to integrate all the electrical devices on the platform we need a microncontroller board or a micro- controller.
+* In order to integrate all the electrical devices on the platform we need a micro-controller board or a micro- controller.
 
 **Primary Choice:**
 * dsPIC33EP256MU806 
@@ -21,8 +20,6 @@
 * This is the most efficient chip with the coolest number of available general purpose I/O.
 * It has a free development environment as well as a free compiler in the C language.  
 
-**Flow Chart:**
-
 **I/O Estimations:**
 * Collision Detector- 2 pins, digital input.
 * Motion Detector- 1 pin, digital input.
@@ -36,4 +33,11 @@
 * IR Receiver- 1 pin, digital input.
 * IR Transmitter- 1 pin, digital output.
 
+**Flow Chart:**
+
+<a href="url"><img src="https://cloud.githubusercontent.com/assets/13893245/10484817/f7ba5b10-724c-11e5-88ac-275eaf502b21.PNG" align="left" height="600" width="650" ></a>    
+
 ***
+
+##References
+[1]Wall-E. 2015.
