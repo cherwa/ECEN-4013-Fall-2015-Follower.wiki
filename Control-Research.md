@@ -35,7 +35,6 @@ FIGURE 1. MICRO-CONTROLLER [1]
 * IR Transmitter- 1 pin, digital output.
 
 **Flow Chart:**
-
 <a href="url"><img src="https://cloud.githubusercontent.com/assets/13893245/10484817/f7ba5b10-724c-11e5-88ac-275eaf502b21.PNG" align="left" height="600" width="650" ></a>    
 
 ***
