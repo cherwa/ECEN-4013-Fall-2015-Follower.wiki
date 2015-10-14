@@ -1,6 +1,5 @@
 # Welcome to the Watchdog/Follower Design Project
 ![alt tag](http://stmarkov.org/wp-content/uploads/2015/06/Wall-E-l.jpg)
-FIGURE H.1. WALL-E [1]
 ***
 
 
