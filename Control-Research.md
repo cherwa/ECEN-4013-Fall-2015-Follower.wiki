@@ -2,7 +2,7 @@
 
 <a href="url"><img src="http://www.microchip.com/_images/ics/medium-dsPIC33EP256MU806-TQFP-64.png" align="center">
 
-FIGURE 1. MICRO-CONTROLLER [1]
+FIGURE C.1. MICRO-CONTROLLER [1]
 
 **Requirements:**
 * In order to integrate all the electrical devices on the platform we need a micro-controller board or a micro- controller.
