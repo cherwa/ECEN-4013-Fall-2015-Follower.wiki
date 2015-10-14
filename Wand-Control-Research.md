@@ -20,7 +20,7 @@ FIGURE C.1. MICRO-CONTROLLER [1]
 * IC16F886 is a basic 8-bit micro-controller that will run the small amount of I/O on the control rod, as well as supporting a couple of peripherals that will be needed for communicating to the watchdog.
 * It has a free complier and development environment.
 
-##References:
+###References:
 [1] Microchip.com, 'PIC16F886 - 8-bit PIC® Microcontrollers', 2015. [Online]. Available: http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC16F886. [Accessed: 14- Oct- 2015].     
 [2] Microchip.com, 'PIC16F886 - 8-bit PIC® Microcontrollers', 2015. [Online]. Available: http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC16F886. [Accessed: 14- Oct- 2015].
 ***
