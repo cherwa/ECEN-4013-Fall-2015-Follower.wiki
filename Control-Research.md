@@ -9,6 +9,7 @@ FIGURE C.1. MICRO-CONTROLLER [1]
 
 **Primary Choice:**
 * dsPIC33EP256MU806 
+* [Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/70616g.pdf)[2]
 
 **Secondary Choice:**
 * dsPIC33EP256MU810
@@ -41,5 +42,5 @@ FIGURE C.1. MICRO-CONTROLLER [1]
 
 ##References
 [1]Wall-E. 2015.
-
+[2]2015. [Online]. Available: http://ww1.microchip.com/downloads/en/DeviceDoc/70616g.pdf. [Accessed: 14- Oct- 2015].
 ***
