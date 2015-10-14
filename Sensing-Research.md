@@ -8,6 +8,10 @@
 * No requirements give for collision.
 * Must follow the wand from up to 15 feet away, and must stop within five feet. 
 
+**Datasheet:**
+
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10485919/2b2df9b6-7252-11e5-876b-6cdbe9e3d52e.PNG)
+
 **Primary Choice:**
 * Physical Sensor 
 
@@ -22,6 +26,10 @@
 * It is by far the cheapest option.
 * Ultrasonic sensors either cost too much or are unreliable from a from a physical standpoint if an off-brand version is purchased.
 * IR sensor is fairly cheap, but overcomplicates the problem.  
+
+**Flow Chart:**
+
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10485589/a2345aca-7250-11e5-8ffa-99ccdd75ab8e.PNG)
 
 ##Motion Detector
 
