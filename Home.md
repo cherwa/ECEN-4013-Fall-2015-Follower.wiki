@@ -21,6 +21,6 @@ Wall-E, the Follower, will follow anyone who has his love, Eve, the control rod.
 * Russell Morrow
 
 ***
-## Sources
-[Wall-E Image](http://stmarkov.org/wp-content/uploads/2015/06/Wall-E-l.jpg)
+## References
+[1]Wall-E. 2015.
 ***
