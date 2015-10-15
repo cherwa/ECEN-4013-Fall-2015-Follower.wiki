@@ -39,7 +39,7 @@ FIGURE M.1. BUTTON [2]
 * The secondary choice would reduce space on the control rod, however, it would add unneeded cost to the project when a simple button will do the job.  
 
 ###References
-[1]1st ed. 2015.
-[2]Physical Button. 2015.
+[1]1st ed. 2015.          
+[2]Physical Button. 2015.     
 [3]T.  others, 'Large Arcade Button with LED - 60mm White ID: 1192 - $5.95 : Adafruit Industries, Unique & fun DIY electronics and kits', Adafruit.com, 2015. [Online]. Available: https://www.adafruit.com/products/1192. [Accessed: 15- Oct- 2015].
 ***
