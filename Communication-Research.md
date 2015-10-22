@@ -5,10 +5,16 @@
 **Requirements:**
 * The device must be able to detect where the control rod is up to 15 feet away and move to within five feet of the control rod. 
 
+**Schematic:**
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10654392/4407e20c-782f-11e5-993f-d757b5dbd48e.png)
+
 **Primary Choice:**
 * QSE113-ND (phototransistor) 
+* [Datasheet](https://www.fairchildsemi.com/datasheets/QS/QSE113.pdf) [1]
 * HSDL-5420 (photodiode) 
+* [Datasheet](http://www.everlight.com/file/ProductFile/PT15-21B-TR8.pdf) [2]
 * LM324DT (OPAMP) 
+* [Datasheet](http://www.st.com/web/en/resource/technical/document/datasheet/CD00000457.pdf) [3]
 
 **Secondary Choice:**
 * 490-7706-ND (Ultrasonic Transducer) 
@@ -24,7 +30,7 @@
 ##IR Transmission
 
 **Requirements:**
-* When motion is detected, fire a IR Packet. 
+* When motion is detected, fire an IR Packet. 
 
 **Primary Choice:**
 * Lumex OED-EL-1L2
@@ -59,6 +65,10 @@
 * IR LED emitters did not vary much once they were narrowed down. 
 * The differences include angle, radiant intensity, and price. 
 
-***
+###References
+[1]1st ed. 2015.         
+[2]1st ed. 2015.        
+[3]1st ed. 2015.
 
+***
 
