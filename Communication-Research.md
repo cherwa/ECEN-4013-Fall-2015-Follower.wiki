@@ -32,10 +32,17 @@
 **Requirements:**
 * When motion is detected, fire an IR Packet. 
 
+**Flowchart:**
+
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10654925/95fd09ce-7835-11e5-8f66-b4a3d5fd174d.png)
+
 **Primary Choice:**
-* Lumex OED-EL-1L2
-* 771-BSH202215
-* 863-NTR4003NT1G
+* Lumex OED-EL-1L2 (IR Emitter)
+* [Datasheet](http://www.lumex.com/content/files/ProductAttachment/OED-EL-1L2.pdf) [4]
+* 771-BSH202215 (P-Channel Mosfet)
+* [Datasheet](http://www.mouser.com/ds/2/302/BSH202-350449.pdf) [5]
+* 863-NTR4003NT1G (N-Channel Mosfet)
+* [Datasheet](http://www.mouser.com/ds/2/308/NTR4003N-D-100326.pdf) [6]
 
 **Secondary Choice:**
 * EL-IR204/H16/L10
@@ -55,8 +62,13 @@
 **Requirements:**
 * Device must be able to receive damage and health packets.
 
+**Flowchart:**
+
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10655252/a4396b4c-7838-11e5-950b-98d6a0d9319d.png)
+
 **Primary Choice:**
 * TSOP4856
+* [Datasheet](http://www.mouser.com/ds/2/427/tsop48-542449.pdf) [7]
 
 **Secondary Choice:**
 * TOP34156
@@ -68,7 +80,10 @@
 ###References
 [1]1st ed. 2015.         
 [2]1st ed. 2015.        
-[3]1st ed. 2015.
+[3]1st ed. 2015.          
+[4]1st ed. 2015.       
+[5]1st ed. 2015.      
+[6]1st ed. 2015.     
+[7]1st ed. 2015.     
 
 ***
-
