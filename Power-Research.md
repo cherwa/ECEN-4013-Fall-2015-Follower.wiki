@@ -8,8 +8,11 @@
 
 **Datasheet:**
 
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10655511/e3131744-783a-11e5-8d17-aeec2591a132.png)
+
 **Primary Choice:** 
-* Venom 20C 2S
+* Venom 20C 2S 
+* [Datasheet](https://system.netsuite.com/core/media/media.nl?id=1760869&c=1327152&h=dd21074dd6e7416e6499&_xt=.pdf) [1]
 
 **Secondary Choice:**
 * LiPo Onyx 2S
@@ -28,8 +31,12 @@
 
 **Datasheet:**
 
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10655556/4f433d9a-783b-11e5-859a-f80f01f13a20.png) 
+
 **Primary Choice:** 
-* TI PTH08080W, Pololu S7V8F3,  MAX16909 
+* TI PTH08080W
+* [Datasheet](
+* Pololu S7V8F3,  MAX16909 
 
 **Secondary Choice:**
 * TI PTH08000W, Adafruit TSR12433, TI PTN78020W
@@ -70,6 +77,9 @@
 * Originally, a VU meter was thought to be used, but that might not be the best option, since a very narrow voltage measurement range is needed.
 * Conventional battery monitoring methods, such as on an average laptop, are quite complex.  
 
-***
 
+##References
+[1]1st ed. 2015.       
+
+***
 
