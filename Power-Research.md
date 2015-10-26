@@ -35,8 +35,11 @@
 
 **Primary Choice:** 
 * TI PTH08080W
-* [Datasheet](
-* Pololu S7V8F3,  MAX16909 
+* [Datasheet](http://www.farnell.com/datasheets/1766996.pdf) [2]
+* Pololu S7V8F3
+* [Datasheet](https://www.pololu.com/product/2118) [3]
+* MAX16909 
+* [Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX16909.pdf) [4]
 
 **Secondary Choice:**
 * TI PTH08000W, Adafruit TSR12433, TI PTN78020W
@@ -53,7 +56,7 @@
 
 ***
 
-#Wathchdog Battery Monitor Research
+#Watchdog Battery Monitor Research
 
 **Requirements:**
 * Be able to visually tell if the watchdog batter is on/off and what the charge percent is.
@@ -80,6 +83,7 @@
 
 ##References
 [1]1st ed. 2015.       
-
+[2]1st ed. 2015.
+[3]Pololu.com, 'Pololu Adjustable Step-Up/Step-Down Voltage Regulator S7V8A', 2015. [Online]. Available: https://www.pololu.com/product/2118. [Accessed: 26- Oct- 2015].          
+[4]1st ed. 2015.
 ***
-
