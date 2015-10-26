@@ -63,8 +63,9 @@
 * Must be low power consumption.    
 
 **Option 1:**
-* Use a quart comparator chip LM339 to drive four LEDs that will visually show the percentage charge on the battery to the user. 
+* Use a quad comparator chip LM324DT to drive four LEDs that will visually show the percentage charge on the battery to the user. 
 * Will require a lot of external circuitry such as a Zener diode for a reference voltage, and a handful of resistors to chop the voltage into different levels and also to limit the current following the LEDs.
+* [Datasheet](http://www.mouser.com/ds/2/389/CD00000457-470912.pdf)       
 
 **Option 2:**
 * Use a ADC to change the analog battery voltage into a digital voltage which would then be input to the micro-controller to be interpreted.
@@ -86,4 +87,5 @@
 [2]1st ed. 2015.
 [3]Pololu.com, 'Pololu Adjustable Step-Up/Step-Down Voltage Regulator S7V8A', 2015. [Online]. Available: https://www.pololu.com/product/2118. [Accessed: 26- Oct- 2015].          
 [4]1st ed. 2015.
+[5]1st ed. 2015.
 ***
