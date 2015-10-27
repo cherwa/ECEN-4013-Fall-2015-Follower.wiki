@@ -50,7 +50,7 @@
 **Prototype:**
 * 4-bit comparator chip to compare discrete predetermined voltage levels against the battery voltage level to approximate how much power is left in the battery.
 
-![alt tag]()
+![alt tag](https://cloud.githubusercontent.com/assets/13893245/10748461/34be8ac8-7c2e-11e5-9acf-fce49a9b5bfc.PNG)
 
 **Test Procedure:**
 * To make sure the battery monitor was behaving correctly, an input voltage was ramped from 8 volts down to 5 volts to test the cutoff voltage of each LED. 
@@ -59,5 +59,4 @@
 ![alt tag](https://cloud.githubusercontent.com/assets/13893245/10740410/2253475e-7bf0-11e5-8831-48f373fb6bb8.png)
 
 ***
-
 
