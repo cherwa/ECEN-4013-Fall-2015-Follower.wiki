@@ -3,7 +3,7 @@
 ![alt tag](
 ## Health 
 ***
-# Mode Prototype
+## Mode
 ***
-# Sound Prototype
+## Sound
 ***
