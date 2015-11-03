@@ -17,7 +17,10 @@ Wall-E, the Follower, will follow anyone who has his love, Eve, the control rod.
 * Kevin Seitz
 * Robert Bloomfield
 * Russell Morrow
+***
 
+## References
+[1]Wall-E. 2015.
 ***
 
 ## Block Diagram
@@ -25,6 +28,3 @@ Wall-E, the Follower, will follow anyone who has his love, Eve, the control rod.
 <a href="url"><img src="http://i.imgur.com/rXitxvb.png" align="left" height="700" width="1500" ></a> 
 ***
 
-## References
-[1]Wall-E. 2015.
-***
