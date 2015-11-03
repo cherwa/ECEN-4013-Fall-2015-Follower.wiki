@@ -27,7 +27,7 @@ Wall-E, the Follower, will follow anyone who has his love, Eve, the control rod.
 
 
 
-<a href="url"><img src="http://i.imgur.com/rXitxvb.png" align="left" height="900" width="2000" ></a>
+<a href="url"><img src="http://i.imgur.com/rXitxvb.png" align="left" height="700" width="5000" ></a>
 
 
 ***
