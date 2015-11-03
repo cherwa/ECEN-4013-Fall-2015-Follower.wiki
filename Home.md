@@ -9,10 +9,7 @@
 ## Introduction
 Wall-E, the Follower, will follow anyone who has his love, Eve, the control rod. He will follow the user until he decides to activate his full power by unleashing the ancient rune on Eve.  When this mode is activated, Wall-E will turn into a watchdog that spins until motion is detected.  This mode will end when the user deactivates the ancient rune.  Wall-E can also release friendly fire.  
 ***
-## Block Diagram
 
-<a href="url"><img src="http://i.imgur.com/rXitxvb.png" align="left" height="700" width="1500" ></a> 
-***
 ## Team Members
 * Kelly Nugent - Project Manager
 * Jacob Harman - Lead Engineer
@@ -22,6 +19,12 @@ Wall-E, the Follower, will follow anyone who has his love, Eve, the control rod.
 * Russell Morrow
 
 ***
+
+## Block Diagram
+
+<a href="url"><img src="http://i.imgur.com/rXitxvb.png" align="left" height="700" width="1500" ></a> 
+***
+
 ## References
 [1]Wall-E. 2015.
 ***
