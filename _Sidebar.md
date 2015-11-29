@@ -6,7 +6,7 @@
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Block-Diagram)    
 [Flow Chart](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Flow-Chart)    
 [Gantt Chart](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Gannt-Chart)    
-[Video]()
+[Video](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Video)
 
 ***
 # Watchdog 
