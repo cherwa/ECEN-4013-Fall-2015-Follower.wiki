@@ -1,4 +1,4 @@
-# Block Diagram 
+# [Block Diagram](http://i.imgur.com/WwkkCxO.png) 
 ![alt tag](http://i.imgur.com/WwkkCxO.png)
 ***
 
