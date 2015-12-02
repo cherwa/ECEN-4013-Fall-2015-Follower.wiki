@@ -10,7 +10,7 @@
 Wall-E, the Follower, will follow anyone who has his love, Eve, the control rod. He will follow the user until he decides to activate his full power by unleashing the ancient rune on Eve.  When this mode is activated, Wall-E will turn into a watchdog that spins until motion is detected.  This mode will end when the user deactivates the ancient rune.  Wall-E can also release friendly fire.  
 ***
 
-## Block Diagram
+## [Block Diagram](http://i.imgur.com/WwkkCxO.png)
 
 <a href="url"><img src="http://i.imgur.com/WwkkCxO.png" align="left" height="550" width="2000" ></a>
 
@@ -30,4 +30,3 @@ Wall-E, the Follower, will follow anyone who has his love, Eve, the control rod.
 [1]Wall-E. 2015.
 
 ***
-
