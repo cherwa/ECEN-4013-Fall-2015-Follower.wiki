@@ -12,13 +12,11 @@
 # Watchdog 
 [Research](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Watchdog-Research)    
 [Prototype](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Watchdog-Prototype)    
-[Documentation](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Watchdog-Documentation)
 
 ***
 # Wand
 [Research](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Wand-Research)    
 [Prototype](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Wand-Prototype)    
-[Documentation](https://github.com/cherwa/ECEN-4013-Fall-2015-Follower/wiki/Wand-Documentation)
 
 ***
 #Integration I
