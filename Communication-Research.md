@@ -27,7 +27,8 @@
 
 **Note:**
 * After unsuccessfully trying the first method, the secondary choice was decided to be used. 
-* See Watchdog > Prototype > Communication for more details.
+* See Watchdog > Prototype > Communication for more details.       
+
 ***
 
 ##IR Transmission
