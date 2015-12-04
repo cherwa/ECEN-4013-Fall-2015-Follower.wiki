@@ -1,5 +1,7 @@
 #Wand Integration II
 
+[![](http://img.youtube.com/vi/Wc4cJv6TYtY.jpg)](http://www.youtube.com/watch?v=Wc4cJv6TYtY&feature=youtu.be)
+
 ![](https://cloud.githubusercontent.com/assets/13893245/11599960/5d5c89a6-9a8f-11e5-855c-8959032bdac7.jpg)
 ![](https://cloud.githubusercontent.com/assets/13893245/11599961/5e8e9526-9a8f-11e5-9266-1d114d5e9336.jpg)
 ![](https://cloud.githubusercontent.com/assets/13893245/11599963/5fa8d250-9a8f-11e5-9e62-d49af7a48ee6.jpg)
