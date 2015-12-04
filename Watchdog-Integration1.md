@@ -1,6 +1,6 @@
 #Watchdog Integration I
 
-[![Wall-E](http://img.youtube.com/vi/qzBThxrpswA&feature=youtu.be/0.jpg)](http://www.youtube.com/watch?v=qzBThxrpswA&feature=youtu.be)
+[![Wall-E](http://img.youtube.com/vi/qzBThxrpswA&feature=youtu.be.jpg)](http://www.youtube.com/watch?v=qzBThxrpswA&feature=youtu.be)
 
 ![](https://cloud.githubusercontent.com/assets/13893245/11598904/159253ee-9a8a-11e5-9bf0-1922badc6146.jpg)
 
