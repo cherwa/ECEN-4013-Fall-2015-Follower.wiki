@@ -18,7 +18,14 @@
 
 ![alt tag](https://cloud.githubusercontent.com/assets/13893245/10747905/8f086400-7c28-11e5-9470-1562849fcad9.png)
 
+**Note:**
+After trying our primary method, we decided to switch to our secondary option of XBee. The XBees are out of the box setup to use the as a RF bridge connection. RSSI pins send a PWM signal that varies. Duty cycle can be used to see strength of signal 
+XBees can send information to the watchdog behind obstacles.
 
+![](https://cloud.githubusercontent.com/assets/13893245/11600597/679c97fe-9a93-11e5-9cd1-2a07c16945a9.jpg)
+
+FIGURE 1.C: X-BEE [1]
+ 
 ***
 
 ##MIRP 
@@ -60,5 +67,7 @@
 
 ![alt tag](https://cloud.githubusercontent.com/assets/13893245/10747968/1aa1d29e-7c29-11e5-8e66-b142d7e4923b.png)
 
-***
+##References
+[1]2015.
 
+***
