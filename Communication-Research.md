@@ -25,6 +25,9 @@
 * The photodiode would be used to determine the distance, but do to response time delay, the phototransistor is needed so that pulse signals coming from the wand can be detected. 
 * The IR LEDs would be the best option for the fact that it would not require as much programing to make it work. 
 
+**Note:**
+* After unsuccessfully trying the first method, the secondary choice was decided to be used. 
+* See Watchdog > Prototype > Communication for more details.
 ***
 
 ##IR Transmission
